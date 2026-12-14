@@ -4,5 +4,10 @@ class Main extends hxd.App {
 	}
 
 	override function init() : Void {
+		
+	}
+
+	override function update(delta: Float) : Void {
+
 	}
 }
