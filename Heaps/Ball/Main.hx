@@ -5,7 +5,7 @@ class Main extends hxd.App {
 		new Main();
 	}
 
-	var count: Int = 1000;
+	var count: Int = 4000;
 	var balls: Array<Ball> = [];
 	var label: h2d.Text;
 
